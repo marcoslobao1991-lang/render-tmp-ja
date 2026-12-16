@@ -1,0 +1,458 @@
+[
+ {
+  "nome": "hook",
+  "de": 0,
+  "ate": 10.68,
+  "video": 0
+ },
+ {
+  "nome": "traducao",
+  "de": 10.68,
+  "ate": 24.07,
+  "video": 9.2
+ },
+ {
+  "nome": "repeticao",
+  "de": 24.07,
+  "ate": 30.36,
+  "video": 20.7
+ },
+ {
+  "nome": "embolado",
+  "de": 30.36,
+  "ate": 36.4,
+  "video": 26.2
+ },
+ {
+  "nome": "primeiroEp",
+  "de": 36.4,
+  "ate": 47.63,
+  "video": 31.3
+ },
+ {
+  "nome": "aulaEUA",
+  "de": 47.63,
+  "ate": 60.97,
+  "video": 41
+ },
+ {
+  "nome": "segundo",
+  "de": 60.97,
+  "ate": 73.99,
+  "video": 52.4
+ },
+ {
+  "nome": "dePrimeira",
+  "de": 73.99,
+  "ate": 84.55,
+  "video": 63.6
+ },
+ {
+  "nome": "operacional",
+  "de": 84.55,
+  "ate": 93.81,
+  "video": 72.7
+ },
+ {
+  "nome": "metas",
+  "de": 93.81,
+  "ate": 109.94,
+  "video": 80.5
+ },
+ {
+  "nome": "unica",
+  "de": 109.94,
+  "ate": 125.45,
+  "video": 94.3
+ },
+ {
+  "nome": "manuela",
+  "de": 125.45,
+  "ate": 134.74,
+  "video": 107.7
+ },
+ {
+  "nome": "noventa",
+  "de": 134.74,
+  "ate": 148.9,
+  "video": 115.8
+ },
+ {
+  "nome": "mundo",
+  "de": 148.9,
+  "ate": 164.27,
+  "video": 127.8
+ },
+ {
+  "nome": "dica",
+  "de": 164.27,
+  "ate": 173.78,
+  "video": 140.9
+ },
+ {
+  "nome": "series",
+  "de": 173.78,
+  "ate": 188.02,
+  "video": 148.9
+ },
+ {
+  "nome": "cotidiano",
+  "de": 188.02,
+  "ate": 201.36,
+  "video": 161.2
+ },
+ {
+  "nome": "vocab",
+  "de": 201.36,
+  "ate": 208.83,
+  "video": 172.6
+ },
+ {
+  "nome": "quinhentas",
+  "de": 208.83,
+  "ate": 220.27,
+  "video": 178.9
+ },
+ {
+  "nome": "calculadora",
+  "de": 220.27,
+  "ate": 240.56,
+  "video": 188.6
+ },
+ {
+  "nome": "mesmas",
+  "de": 240.56,
+  "ate": 248.49,
+  "video": 206.1
+ },
+ {
+  "nome": "semSentido",
+  "de": 248.49,
+  "ate": 261.24,
+  "video": 212.9
+ },
+ {
+  "nome": "essencialTit",
+  "de": 261.24,
+  "ate": 270.39,
+  "video": 223.4
+ },
+ {
+  "nome": "peso",
+  "de": 270.39,
+  "ate": 290.33,
+  "video": 231.1
+ },
+ {
+  "nome": "jaConhece",
+  "de": 290.33,
+  "ate": 305.48,
+  "video": 248
+ },
+ {
+  "nome": "palavraDia",
+  "de": 305.48,
+  "ate": 316.56,
+  "video": 260.8
+ },
+ {
+  "nome": "temTudo",
+  "de": 316.56,
+  "ate": 339.6,
+  "video": 270.2
+ },
+ {
+  "nome": "tresTemp",
+  "de": 339.6,
+  "ate": 362.33,
+  "video": 289.5
+ },
+ {
+  "nome": "funil",
+  "de": 362.33,
+  "ate": 399.97,
+  "video": 308.2
+ },
+ {
+  "nome": "focado",
+  "de": 399.97,
+  "ate": 415.51,
+  "video": 339.8
+ },
+ {
+  "nome": "nitido",
+  "de": 415.51,
+  "ate": 427.74,
+  "video": 353.1
+ },
+ {
+  "nome": "segundaCena",
+  "de": 427.74,
+  "ate": 438.54,
+  "video": 362.4
+ },
+ {
+  "nome": "metaEp",
+  "de": 438.54,
+  "ate": 461.16,
+  "video": 371.2
+ },
+ {
+  "nome": "resultado",
+  "de": 461.16,
+  "ate": 469.93,
+  "video": 390
+ },
+ {
+  "nome": "musico",
+  "de": 469.93,
+  "ate": 480.16,
+  "video": 397.5
+ },
+ {
+  "nome": "trechos",
+  "de": 480.16,
+  "ate": 503.2,
+  "video": 406.4
+ },
+ {
+  "nome": "vantagem",
+  "de": 503.2,
+  "ate": 524.46,
+  "video": 426.1
+ },
+ {
+  "nome": "confianca",
+  "de": 524.46,
+  "ate": 537.98,
+  "video": 444.4
+ },
+ {
+  "nome": "cinco",
+  "de": 537.98,
+  "ate": 560.75,
+  "video": 456
+ },
+ {
+  "nome": "risada",
+  "de": 560.75,
+  "ate": 581.06,
+  "video": 475.3
+ },
+ {
+  "nome": "escada5",
+  "de": 581.06,
+  "ate": 598.18,
+  "video": 492.8
+ },
+ {
+  "nome": "musico2",
+  "de": 598.18,
+  "ate": 623.77,
+  "video": 507.2
+ },
+ {
+  "nome": "blocos",
+  "de": 623.77,
+  "ate": 637.03,
+  "video": 527.9
+ },
+ {
+  "nome": "centenas",
+  "de": 637.03,
+  "ate": 646.43,
+  "video": 539.1
+ },
+ {
+  "nome": "exemplo",
+  "de": 646.43,
+  "ate": 655.77,
+  "video": 547.3
+ },
+ {
+  "nome": "honestidad",
+  "de": 655.77,
+  "ate": 693.83,
+  "video": 555.3
+ },
+ {
+  "nome": "oQue",
+  "de": 693.83,
+  "ate": 704.05,
+  "video": 587.6
+ },
+ {
+  "nome": "metaClara",
+  "de": 704.05,
+  "ate": 728.83,
+  "video": 596.3
+ },
+ {
+  "nome": "conteudo",
+  "de": 728.83,
+  "ate": 748.17,
+  "video": 617.6
+ },
+ {
+  "nome": "appEntrega",
+  "de": 748.17,
+  "ate": 772.79,
+  "video": 633.6
+ },
+ {
+  "nome": "planoVoo",
+  "de": 772.79,
+  "ate": 782.72,
+  "video": 654.6
+ },
+ {
+  "nome": "fala",
+  "de": 782.72,
+  "ate": 811.87,
+  "video": 662.9
+ },
+ {
+  "nome": "shadowing",
+  "de": 811.87,
+  "ate": 838.61,
+  "video": 687.5
+ },
+ {
+  "nome": "travados",
+  "de": 838.61,
+  "ate": 884.53,
+  "video": 710.4
+ },
+ {
+  "nome": "custo",
+  "de": 884.53,
+  "ate": 906.05,
+  "video": 749.6
+ },
+ {
+  "nome": "poderia",
+  "de": 906.05,
+  "ate": 931.04,
+  "video": 767.9
+ },
+ {
+  "nome": "pilha",
+  "de": 931.04,
+  "ate": 956.21,
+  "video": 789.3
+ },
+ {
+  "nome": "baixa",
+  "de": 956.21,
+  "ate": 965.87,
+  "video": 811
+ },
+ {
+  "nome": "preco",
+  "de": 965.87,
+  "ate": 980.14,
+  "video": 819.4
+ },
+ {
+  "nome": "naoCurso",
+  "de": 980.14,
+  "ate": 1006.08,
+  "video": 831.7
+ },
+ {
+  "nome": "clique",
+  "de": 1006.08,
+  "ate": 1018.45,
+  "video": 853.6
+ },
+ {
+  "nome": "fases",
+  "de": 1018.45,
+  "ate": 1026.11,
+  "video": 864
+ },
+ {
+  "nome": "fase1",
+  "de": 1026.11,
+  "ate": 1040.43,
+  "video": 870.7
+ },
+ {
+  "nome": "fase2",
+  "de": 1040.43,
+  "ate": 1067.7,
+  "video": 882.9
+ },
+ {
+  "nome": "fase3",
+  "de": 1067.7,
+  "ate": 1093.59,
+  "video": 906.3
+ },
+ {
+  "nome": "acesso",
+  "de": 1093.59,
+  "ate": 1118.53,
+  "video": 927.4
+ },
+ {
+  "nome": "coragem",
+  "de": 1118.53,
+  "ate": 1140.63,
+  "video": 948.8
+ },
+ {
+  "nome": "g7",
+  "de": 1140.63,
+  "ate": 1171.29,
+  "video": 967.7
+ },
+ {
+  "nome": "semPergunta",
+  "de": 1171.29,
+  "ate": 1181.07,
+  "video": 993.7
+ },
+ {
+  "nome": "g90",
+  "de": 1181.07,
+  "ate": 1209.62,
+  "video": 1002.2
+ },
+ {
+  "nome": "g90cond",
+  "de": 1209.62,
+  "ate": 1236.78,
+  "video": 1026.7
+ },
+ {
+  "nome": "risco",
+  "de": 1236.78,
+  "ate": 1250.91,
+  "video": 1049.9
+ },
+ {
+  "nome": "recap",
+  "de": 1250.91,
+  "ate": 1271.28,
+  "video": 1061.8
+ },
+ {
+  "nome": "viraChave",
+  "de": 1271.28,
+  "ate": 1286.74,
+  "video": 1079
+ },
+ {
+  "nome": "decisao",
+  "de": 1286.74,
+  "ate": 1308.24,
+  "video": 1092.2
+ },
+ {
+  "nome": "pronto",
+  "de": 1308.24,
+  "ate": 1325.82,
+  "video": 1109.8
+ }
+]
